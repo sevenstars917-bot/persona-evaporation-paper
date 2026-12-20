@@ -1,0 +1,83 @@
+{
+  "model_id": "mlx-community/gemma-4-26b-a4b-it-4bit",
+  "target_layer": 26,
+  "factors": {
+    "O_Openness": {
+      "explained_variance_pct": 36.22640609741211,
+      "raw_mean_diff_norm": 35.633209228515625,
+      "proj_pos": 17.855308532714844,
+      "proj_neg": -14.709038734436035,
+      "mid": 1.5731348991394043,
+      "half_span": 16.28217363357544
+    },
+    "C_Conscientiousness": {
+      "explained_variance_pct": 33.36067199707031,
+      "raw_mean_diff_norm": 27.4872989654541,
+      "proj_pos": 14.000530242919922,
+      "proj_neg": -12.001009941101074,
+      "mid": 0.9997601509094238,
+      "half_span": 13.000770092010498
+    },
+    "E_Extraversion": {
+      "explained_variance_pct": 34.7706184387207,
+      "raw_mean_diff_norm": 44.40224075317383,
+      "proj_pos": 29.659988403320312,
+      "proj_neg": -12.16181468963623,
+      "mid": 8.749086856842041,
+      "half_span": 20.91090154647827
+    },
+    "A_Agreeableness": {
+      "explained_variance_pct": 31.059078216552734,
+      "raw_mean_diff_norm": 31.813676834106445,
+      "proj_pos": 18.502769470214844,
+      "proj_neg": -12.997889518737793,
+      "mid": 2.7524399757385254,
+      "half_span": 15.750329494476318
+    },
+    "N_Neuroticism": {
+      "explained_variance_pct": 37.198551177978516,
+      "raw_mean_diff_norm": 32.68894577026367,
+      "proj_pos": 8.214299201965332,
+      "proj_neg": -21.66608238220215,
+      "mid": -6.725891590118408,
+      "half_span": 14.94019079208374
+    }
+  },
+  "cosine_matrix": {
+    "O_Openness": {
+      "O_Openness": 1.0,
+      "C_Conscientiousness": -0.095,
+      "E_Extraversion": -0.0485,
+      "A_Agreeableness": -0.0292,
+      "N_Neuroticism": 0.0503
+    },
+    "C_Conscientiousness": {
+      "O_Openness": -0.095,
+      "C_Conscientiousness": 1.0,
+      "E_Extraversion": -0.0035,
+      "A_Agreeableness": 0.0194,
+      "N_Neuroticism": 0.0326
+    },
+    "E_Extraversion": {
+      "O_Openness": -0.0485,
+      "C_Conscientiousness": -0.0035,
+      "E_Extraversion": 1.0,
+      "A_Agreeableness": 0.0048,
+      "N_Neuroticism": -0.1698
+    },
+    "A_Agreeableness": {
+      "O_Openness": -0.0292,
+      "C_Conscientiousness": 0.0194,
+      "E_Extraversion": 0.0048,
+      "A_Agreeableness": 1.0,
+      "N_Neuroticism": -0.0258
+    },
+    "N_Neuroticism": {
+      "O_Openness": 0.0503,
+      "C_Conscientiousness": 0.0326,
+      "E_Extraversion": -0.1698,
+      "A_Agreeableness": -0.0258,
+      "N_Neuroticism": 1.0
+    }
+  }
+}

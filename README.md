@@ -2,7 +2,11 @@
 
 > Measuring Internal Personality Shifts (Big Five: O/C/E/A/N) in `Gemma-4-26B-A4B` via Layer-26 Linear SVD Probes across Japanese and English ($N=200$).
 
-**Status**: Local experimental draft (pre-publication).
+**Status**: `v1.0.0` (Measured $N=200$ bilingual dataset, statistical tables, 300 DPI figures, and technical report included).
+
+- **Technical Report (English)**: [`paper/technical_report.md`](paper/technical_report.md)
+- **日本語版レポート**: [`paper/technical_report_ja.md`](paper/technical_report_ja.md)
+- **Full Statistical Summary (52 comparisons)**: [`results/stats_summary.md`](results/stats_summary.md)
 
 ## Overview
 
@@ -33,8 +37,9 @@ In LLM agent harnesses, system prompts (persona instructions) and injected memor
 │   ├── 02_run_experiments.py      # Run 1-pass prefill measurements for Exp 1 & Exp 2 (MLX)
 │   ├── 03_analyze_stats.py        # Paired statistical tests, effect sizes, Bootstrap 95% CI
 │   └── 04_plot_figures.py         # Publication-ready 300 DPI figures
-├── results/                       # Raw scan JSONs, summary CSVs, and generated figures
-└── paper/                         # Short Technical Report source (Typst / Markdown)
+├── results/                       # Raw scan JSONs, summary tables, and 300 DPI figures
+├── paper/                         # Short Technical Report (English & Japanese)
+└── CITATION.cff                   # Citation metadata for GitHub / Zenodo DOI
 ```
 
 ## Quickstart
