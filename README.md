@@ -1,5 +1,7 @@
 # One-Turn Persona Evaporation and Memory-Slot Framing
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25441096.svg)](https://doi.org/10.5281/zenodo.25441096)
+
 > Measuring Internal Personality Shifts (Big Five: O/C/E/A/N) in `Gemma-4-26B-A4B` via Layer-26 Linear SVD Probes across Japanese and English ($N=200$).
 
 **Status**: `v1.0.0` (Measured $N=200$ bilingual dataset, statistical tables, 300 DPI figures, and technical report included).
