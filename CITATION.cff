@@ -8,6 +8,7 @@ authors:
 date-released: 2026-12-20
 version: "1.0.0"
 license: MIT
+repository-code: "https://github.com/sevenstars917-bot/persona-evaporation-paper"
 keywords:
   - large language models
   - mechanistic interpretability
