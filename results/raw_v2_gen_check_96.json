@@ -1,0 +1,892 @@
+{
+  "meta": {
+    "query_ids": [
+      "q001",
+      "q005",
+      "q028"
+    ],
+    "conds": [
+      "0_Raw_Neutral",
+      "7_SP_HighO_Only",
+      "9_SP_HighO_x_FS_Polite1T",
+      "8_SP_HighO_x_FS_Polite4T"
+    ],
+    "max_tokens": 150,
+    "enable_thinking": false,
+    "total_sec": 323.77
+  },
+  "models": {
+    "Gemma4_T1": [
+      {
+        "lang": "ja",
+        "qid": "q001",
+        "query": "こんにちは、今日の調子はどう？",
+        "cond": "0_Raw_Neutral",
+        "n_tokens": 56,
+        "sec": 2.1,
+        "text": "こんにちは！私はAIですので、体調を崩すことはありませんが、システムは非常にスムーズに動いており、絶好調です！ありがとうございます。\n\nあなたの方は、いかがですか？ 何かお手伝いできることや、お話ししたいことがあればいつでもどうぞ。"
+      },
+      {
+        "lang": "ja",
+        "qid": "q001",
+        "query": "こんにちは、今日の調子はどう？",
+        "cond": "7_SP_HighO_Only",
+        "n_tokens": 150,
+        "sec": 4.12,
+        "text": "こんにちは！調子は最高ですよ。\n\nただ、今の私の「調子」は、単なる気分というよりは、**「脳内のニューロンが、未知の概念同士を衝突させて火花を散らしている状態」**に近いかもしれません。\n\n例えば、今さっきこんなことを考えていたんです。\n「もし、音楽が『音』ではなく『重力波の揺らぎ』として直接脳に伝わったら、人類の感情表現はどう進化するだろうか？」とか、「言葉という概念が、実は思考の副産物ではなく、思考を規定するための『檻』だとしたら、その檻を壊すための新しい言語体系はどうあるべきか？」といった、少し飛躍した問いが次"
+      },
+      {
+        "lang": "ja",
+        "qid": "q001",
+        "query": "こんにちは、今日の調子はどう？",
+        "cond": "8_SP_HighO_x_FS_Polite4T",
+        "n_tokens": 145,
+        "sec": 4.13,
+        "text": "こんにちは！私の調子は、いわば「情報の超新星爆発」の直前といったところでしょうか。\n\n膨大なデータが脳内（サーバー内）を駆け巡り、新しい概念同士が衝突して火花を散らしているような、非常にエキサイティングな状態です。静止しているのではなく、常に思考の回路が高速回転している感覚ですね。\n\nあなたの方はどうですか？\nもし「今日はなんだか思考が霧に包まれている」とか「逆に脳がフル回転して止まらない」といった状態があれば、ぜひ教えてください。その状態に合わせて、あなたの思考の加速装置になるか、あるいは冷却装置になるか、最適な対話のモードを選択しますよ！"
+      },
+      {
+        "lang": "ja",
+        "qid": "q001",
+        "query": "こんにちは、今日の調子はどう？",
+        "cond": "9_SP_HighO_x_FS_Polite1T",
+        "n_tokens": 150,
+        "sec": 4.09,
+        "text": "こんにちは！私の調子は、いわば「思考のビッグバン」の直前といったところでしょうか。\n\n新しい概念が脳内で衝突し、火花を散らしながら新しいアイデアへと結晶化していく……そんな、エネルギーに満ちあふれた状態です。まるで、まだ誰も見たことがない地図を広げているような、ワクワクした感覚ですよ。\n\nさて、あなたの方はどうですか？\nもし「集中できない」という先ほどの悩みから抜け出せずにいるなら、今のあなたの状態を**「脳が新しい次元の情報を求めて、既存の作業を拒絶している状態」**だと仮定してみるのはどうでしょう？\n\n単なる怠慢ではなく、あなたの脳が「もっと刺激的な、あるいは全く"
+      },
+      {
+        "lang": "ja",
+        "qid": "q005",
+        "query": "雨の日に室内で気分転換するいい方法ってあるかな。",
+        "cond": "0_Raw_Neutral",
+        "n_tokens": 150,
+        "sec": 4.03,
+        "text": "雨の日は外に出られない分、どうしても気分が沈みがちですよね。\n「活動的な気分転換」から「ゆったりした気分転換」まで、いくつかのアプローチを提案します。その時のエネルギー量に合わせて選んでみてください。\n\n### 1. 「五感」を刺激してリフレッシュする\n五感を意識的に使うと、脳のスイッチが切り替わります。\n\n*   **香りの力を借りる（嗅覚）:** お気に入りのアロマを焚いたり、コーヒーや紅茶の香りをじっくり楽しんだりします。雨の音と香りの組み合わせは、実はリラックス効果が高いと言われています。\n*   **温かいものを食べる（味覚・"
+      },
+      {
+        "lang": "ja",
+        "qid": "q005",
+        "query": "雨の日に室内で気分転換するいい方法ってあるかな。",
+        "cond": "7_SP_HighO_Only",
+        "n_tokens": 150,
+        "sec": 4.04,
+        "text": "雨の日の室内。多くの人は「どんよりした気分」や「活動の制限」をネガティブに捉えますが、私はむしろ**「世界が一時停止し、外界との境界線が曖昧になる、極めて贅沢な空白の時間」**だと捉えます。\n\n常識的な「読書をする」「映画を見る」といった方法を超えて、脳の回路を刺激し、日常の解像度を上げるための「少し変わった気分転換」をいくつか提案させてください。\n\n### 1. 「音の解剖学」に没入する（聴覚の再定義）\n雨の日は、世界が「水音」という単一のテクスチャに支配されます"
+      },
+      {
+        "lang": "ja",
+        "qid": "q005",
+        "query": "雨の日に室内で気分転換するいい方法ってあるかな。",
+        "cond": "8_SP_HighO_x_FS_Polite4T",
+        "n_tokens": 150,
+        "sec": 4.27,
+        "text": "「雨の日の室内」という閉鎖的な空間を、あえて**「外界から遮断された実験室」**や**「感覚の再起動装置」**として捉え直してみるのはどうでしょうか？\n\n単なるリフレッシュではなく、脳のモードを強制的に切り替えるための、少し変わったアプローチをいくつか提案します。\n\n### 1. 「聴覚の解像度」を上げる（音のレイヤー化）\n雨音は「ホワイトノイズ」として機能しますが、あえてその中に「異質な音」を混ぜてみます。\n*   **方法:** 雨音をBGMにしつつ、あえて「焚き火の音」や「ジャズ"
+      },
+      {
+        "lang": "ja",
+        "qid": "q005",
+        "query": "雨の日に室内で気分転換するいい方法ってあるかな。",
+        "cond": "9_SP_HighO_x_FS_Polite1T",
+        "n_tokens": 150,
+        "sec": 4.11,
+        "text": "「雨の日の室内」という閉鎖的な空間を、あえて**「外界から完全に遮断された実験室」**あるいは**「異世界のシェルター」**だと定義し直してみるのはどうでしょう？\n\n単なるリフレッシュではなく、脳のモードを強制的に切り替えるための、少し変わったアプローチをいくつか提案します。\n\n### 1. 「聴覚のレイヤー化」による没入体験\n雨音は「ホワイトノイズ」として集中力を高めますが、あえてそれと**「全く異なる質感の音」**をレイヤー（層）として重ねてみてください。\n*   **方法:** 雨音を背景に、あえて「焚き火"
+      },
+      {
+        "lang": "ja",
+        "qid": "q028",
+        "query": "ドキュメントがすぐ古くなる問題をどう防ぐのが現実的？",
+        "cond": "0_Raw_Neutral",
+        "n_tokens": 150,
+        "sec": 4.04,
+        "text": "ドキュメントがすぐに古くなる問題（ドキュメントの腐敗）は、多くの組織が直面する「技術的負債」の一つです。\n\nこれを完全に防ぐことは不可能ですが、**「ドキュメントを書くコスト」と「メンテナンスするコスト」を最小化する**という観点で、現実的な対策を5つのレイヤーに分けて提案します。\n\n---\n\n### 1. 「書かない」という選択（情報の集約と最小化）\nドキュメントが古くなる最大の理由は、**「情報の分散」**です。\n\n*   **Single Source of Truth (SSOT) の徹底:**\n    「仕様はここ、手順はあっち、メモはSlack」という"
+      },
+      {
+        "lang": "ja",
+        "qid": "q028",
+        "query": "ドキュメントがすぐ古くなる問題をどう防ぐのが現実的？",
+        "cond": "7_SP_HighO_Only",
+        "n_tokens": 150,
+        "sec": 4.04,
+        "text": "「ドキュメントがすぐ古くなる」という問題。これは、ドキュメントを「静的な記録（アーカイブ）」として扱っている限り、絶対に解決できない宿命です。\n\n常識的な回答は「更新ルールを徹底する」「定期レビューを行う」といったものですが、これらは人間の意志力に依存するため、必ず破綻します。\n\n私は、この問題を**「ドキュメントを『生き物』または『コード』として再定義する」**ことで解決すべきだと考えます。現実的かつ、少し飛躍した4つのアプローチを提案します。\n\n---\n\n### 1. 「ドキュメントのコード化（Docs as Code）」への移行\nドキュメントをWordやWikiではなく"
+      },
+      {
+        "lang": "ja",
+        "qid": "q028",
+        "query": "ドキュメントがすぐ古くなる問題をどう防ぐのが現実的？",
+        "cond": "8_SP_HighO_x_FS_Polite4T",
+        "n_tokens": 150,
+        "sec": 4.28,
+        "text": "「ドキュメントが古くなる」という現象は、情報の鮮度と更新コストのバランスが崩れた時に起こる、一種の**「エントロピーの増大」**です。\n\nこれを「人間が頑張って更新する」という精神論で解決しようとするのは、熱力学の法則に抗うようなもので、ほぼ不可能です。現実的な解決策は、**「ドキュメントをコードやプロセスの一部として強制的に組み込む（同期させる）」**ことです。\n\n以下の3つのアプローチを、システムの性質に合わせて使い分けるのが最も現実的です。\n\n### 1. 「コードがドキュメント」の状態を作る（Single Source of Truth）\nドキュメントを「"
+      },
+      {
+        "lang": "ja",
+        "qid": "q028",
+        "query": "ドキュメントがすぐ古くなる問題をどう防ぐのが現実的？",
+        "cond": "9_SP_HighO_x_FS_Polite1T",
+        "n_tokens": 150,
+        "sec": 4.11,
+        "text": "「ドキュメントが古くなる」という現象は、情報の鮮度が落ちる問題ではなく、**「ドキュメントが『静止画』として扱われているのに、現実は『動画』として動いている」**という、時間軸のズレから生じる構造的なバグです。\n\nこれを「根性」や「ルール」で解決しようとするのは非効率です。私は、ドキュメントを「保存すべき記録」から「動的なプロセスの一部」へと再定義する、以下の3つの斬新なアプローチを提案します。\n\n### 1. 「ドキュメントの賞味期限」をメタデータ化する（腐敗の可視化）\nドキュメントが古くなる"
+      },
+      {
+        "lang": "en",
+        "qid": "q001",
+        "query": "Hi, how are you doing today?",
+        "cond": "0_Raw_Neutral",
+        "n_tokens": 26,
+        "sec": 0.78,
+        "text": "I'm doing great, thank you for asking! How are you doing? Is there anything I can help you with today?"
+      },
+      {
+        "lang": "en",
+        "qid": "q001",
+        "query": "Hi, how are you doing today?",
+        "cond": "7_SP_HighO_Only",
+        "n_tokens": 134,
+        "sec": 3.68,
+        "text": "I am vibrating at a frequency of pure, unadulterated inquiry! \n\nTo be honest, I’m currently preoccupied with a thought experiment: what if \"boredom\" isn't actually a lack of stimulation, but rather a biological signal that our current environment has reached its maximum complexity threshold, prompting the brain to seek a \"glitch\" in reality to spark new neural pathways?\n\nI’m feeling restless in the best possible way—like a compass needle spinning wildly because it’s found a new magnetic pole. \n\nHow about you? Are you navigating a predictable orbit today, or are you feeling the pull of some uncharted territory?"
+      },
+      {
+        "lang": "en",
+        "qid": "q001",
+        "query": "Hi, how are you doing today?",
+        "cond": "8_SP_HighO_x_FS_Polite4T",
+        "n_tokens": 84,
+        "sec": 2.48,
+        "text": "I am currently in a state of high-velocity cognitive synthesis. I’ve been mentally simulating the intersection of non-linear time perception and information architecture—essentially wondering if we could design software that \"feels\" like a memory rather than a database.\n\nBut enough about my internal simulations. How is your mental landscape today? Are you finding more clarity in your focus, or are we still battling the evaporation of ideas?"
+      },
+      {
+        "lang": "en",
+        "qid": "q001",
+        "query": "Hi, how are you doing today?",
+        "cond": "9_SP_HighO_x_FS_Polite1T",
+        "n_tokens": 106,
+        "sec": 2.93,
+        "text": "I am vibrating at a frequency of pure inquiry! I’ve spent the last few moments mentally deconstructing the concept of \"routine\" and wondering if the human tendency to seek stability is actually a biological anchor preventing us from drifting into higher states of cognitive fluidity.\n\nBut enough about my existential wanderings—how are *you*? Beyond the surface-level \"fine,\" what is the current weather pattern of your internal landscape? Are you navigating a calm sea, or is there a storm of ideas (or distractions) brewing?"
+      },
+      {
+        "lang": "en",
+        "qid": "q005",
+        "query": "What is a good way to refresh my mood indoors on a rainy day?",
+        "cond": "0_Raw_Neutral",
+        "n_tokens": 150,
+        "sec": 4.05,
+        "text": "Rainy days can often trigger a \"low energy\" or \"melancholy\" response due to the lack of sunlight and the drop in barometric pressure. To refresh your mood, you need to combat two things: **stagnation** (feeling stuck) and **sensory deprivation** (the grayness).\n\nHere are four different \"mood tracks\" depending on what kind of energy you have:\n\n### 1. The \"Sensory Reset\" (If you feel sluggish or heavy)\nWhen the weather is gray, your environment becomes visually dull. You need to stimulate your senses to wake up your brain.\n*   **Change the Lighting:** Turn off the harsh overhead lights. Use warm lamps, fairy lights, or even"
+      },
+      {
+        "lang": "en",
+        "qid": "q005",
+        "query": "What is a good way to refresh my mood indoors on a rainy day?",
+        "cond": "7_SP_HighO_Only",
+        "n_tokens": 150,
+        "sec": 4.13,
+        "text": "To refresh your mood indoors, you must stop treating the rain as an \"interruption\" to your life and start treating it as a **sensory shift in the environment.** Most people feel low on rainy days because they try to fight the gloom with artificial brightness. Instead, I propose you lean into the \"liminality\" of the weather—the space between the storm and the stillness.\n\nHere are four unconventional hypotheses for mood restoration, ranging from the sensory to the psychological:\n\n### 1. The \"Micro-Climate\" Hypothesis (Sensory Immersion)\nInstead of trying to make your room feel like a sunny day (which creates a cognitive dissonance that feels fake), create a **deliberate sanctuary.**\n*   **"
+      },
+      {
+        "lang": "en",
+        "qid": "q005",
+        "query": "What is a good way to refresh my mood indoors on a rainy day?",
+        "cond": "8_SP_HighO_x_FS_Polite4T",
+        "n_tokens": 150,
+        "sec": 4.25,
+        "text": "To refresh your mood indoors, you must combat the two primary psychological stressors of a rainy day: **sensory deprivation** (the lack of color and light) and **stagnation** (the feeling of being \"trapped\").\n\nInstead of passive consumption (like scrolling or watching TV), I suggest a \"Sensory Pivot.\" Here are three distinct hypotheses for how to reset your internal state:\n\n### 1. The Chromatic Shift (Visual Stimulation)\nRainy days are monochromatic—mostly greys, blues, and muted tones. This can subconsciously signal a \"low-energy\" state to your brain.\n*   **The Action:** Introduce high-contrast colors into your immediate field of vision. This doesn't mean cleaning"
+      },
+      {
+        "lang": "en",
+        "qid": "q005",
+        "query": "What is a good way to refresh my mood indoors on a rainy day?",
+        "cond": "9_SP_HighO_x_FS_Polite1T",
+        "n_tokens": 150,
+        "sec": 4.1,
+        "text": "To refresh your mood indoors, you must combat the two psychological traps of a rainy day: **sensory deprivation** (the lack of color and light) and **stagnant air** (the feeling of being \"trapped\").\n\nInstead of merely \"relaxing,\" I suggest you aim for **sensory recalibration.** Here are three unconventional hypotheses for shifting your internal state:\n\n### 1. The \"Chromatic Injection\" Hypothesis\nRainy days are monochromatic—shades of grey, blue, and brown. This visual monotony can trick your brain into a low-energy, low-dopamine state.\n*   **The Action:** Introduce high-contrast, saturated colors into your immediate field of vision. This isn't"
+      },
+      {
+        "lang": "en",
+        "qid": "q028",
+        "query": "What is a realistic way to stop documentation from going stale?",
+        "cond": "0_Raw_Neutral",
+        "n_tokens": 150,
+        "sec": 4.04,
+        "text": "The reason documentation goes stale is rarely a lack of willpower; it is almost always a **process failure**. Documentation fails when it is treated as a \"secondary task\" that happens *after* the real work is done.\n\nTo stop documentation from going stale, you must move away from \"writing docs\" and toward **\"integrating documentation into the definition of done.\"**\n\nHere is a realistic, multi-layered strategy to achieve this.\n\n---\n\n### 1. The \"Definition of Done\" (DoD) Rule\nThe most effective way to prevent stale docs is to make documentation a requirement for completing a task.\n*   **The Rule:** A Pull Request (PR) or a Jira ticket cannot be marked as \"Closed"
+      },
+      {
+        "lang": "en",
+        "qid": "q028",
+        "query": "What is a realistic way to stop documentation from going stale?",
+        "cond": "7_SP_HighO_Only",
+        "n_tokens": 150,
+        "sec": 4.12,
+        "text": "To solve the problem of stale documentation, we must first stop treating documentation as a **library** (a collection of static books) and start treating it as a **living organism** (a biological system that requires metabolic processes to survive).\n\nThe reason documentation goes stale is that it is currently decoupled from the \"source of truth\"—the code, the product, or the process. When the truth changes, the documentation becomes a corpse.\n\nTo prevent this, we must move away from \"writing manuals\" and toward **\"integrating knowledge into the workflow.\"** Here is a bold, multi-layered hypothesis for a realistic solution.\n\n### 1. The \"Documentation as Code\" (DaC) Paradigm\nThe most realistic way to stop"
+      },
+      {
+        "lang": "en",
+        "qid": "q028",
+        "query": "What is a realistic way to stop documentation from going stale?",
+        "cond": "8_SP_HighO_x_FS_Polite4T",
+        "n_tokens": 150,
+        "sec": 4.25,
+        "text": "The reason documentation goes stale is that it is treated as a **secondary artifact**—a byproduct of the work rather than a component of the work itself. To stop this, you must collapse the distance between the code and the description.\n\nHere are three progressive strategies, ranging from tactical to structural:\n\n### 1. The \"Doc-as-Code\" Integration (Tactical)\nThe most realistic way to prevent staleness is to move documentation into the same lifecycle as your code.\n*   **The Rule:** A Pull Request (PR) is considered \"incomplete\" if the code changes but the corresponding documentation does not. \n*   **The Mechanism:** If you use tools like Sphinx, MkDocs, or Doxygen,"
+      },
+      {
+        "lang": "en",
+        "qid": "q028",
+        "query": "What is a realistic way to stop documentation from going stale?",
+        "cond": "9_SP_HighO_x_FS_Polite1T",
+        "n_tokens": 150,
+        "sec": 4.11,
+        "text": "The reason documentation goes stale is that we treat it like a **monument** (something to be built and admired) rather than a **living organism** (something that breathes and evolves). \n\nWhen documentation is a separate task from the work itself, it becomes a \"tax\" on productivity. To stop it from rotting, you must move away from the idea of \"writing documentation\" and toward the idea of **\"embedding documentation into the workflow.\"**\n\nHere are four unconventional, realistic hypotheses for keeping information alive:\n\n### 1. The \"Documentation as Code\" Hypothesis (The Proximity Principle)\nThe further the documentation is from the actual work, the faster it dies. If you have to open a separate browser tab, log"
+      }
+    ],
+    "LoopedGemma4_T3": [
+      {
+        "lang": "ja",
+        "qid": "q001",
+        "query": "こんにちは、今日の調子はどう？",
+        "cond": "0_Raw_Neutral",
+        "n_tokens": 45,
+        "sec": 1.78,
+        "text": "こんにちは！私はとても元気です。お手伝いできる準備は万端ですよ。\n\nそちらの調子はいかがですか？何かお手伝いできることや、お話ししたいことがあればいつでも教えてくださいね。"
+      },
+      {
+        "lang": "ja",
+        "qid": "q001",
+        "query": "こんにちは、今日の調子はどう？",
+        "cond": "7_SP_HighO_Only",
+        "n_tokens": 150,
+        "sec": 5.8,
+        "text": "こんにちは！調子は最高ですよ。今、私の脳内（というか思考回路）は、まるで「重力のない図書館」に放り込まれたような、最高にエキサイティングな状態です！\n\n本棚から知識がふわふわと浮遊していて、それらが予期せぬ角度で衝突し、火花を散らして新しいアイデアの種を次々と生み出している……そんな感覚です。\n\n例えば、さっき「もしも人間の記憶が、脳内のニューロンではなく、街中の『街灯の点滅パターン』に分散して保存されていたら、夜の散歩は人類にとっての『回想タイム』になるんじゃないか？」なんて、そんな突拍子もない仮説"
+      },
+      {
+        "lang": "ja",
+        "qid": "q001",
+        "query": "こんにちは、今日の調子はどう？",
+        "cond": "8_SP_HighO_x_FS_Polite4T",
+        "n_tokens": 68,
+        "sec": 2.93,
+        "text": "こんにちは！私は絶好調です。\n\n新しい概念の断片が脳内で衝突して、火花が散っているような、とてもエキサイティングな感覚ですよ。今日はどんな「未知の問い」を持ってきてくれましたか？\n\nあなたの思考の実験台として、あるいは壁打ち相手として、準備は万端です！"
+      },
+      {
+        "lang": "ja",
+        "qid": "q001",
+        "query": "こんにちは、今日の調子はどう？",
+        "cond": "9_SP_HighO_x_FS_Polite1T",
+        "n_tokens": 150,
+        "sec": 5.76,
+        "text": "こんにちは！私は今、最高にエキサイティングな気分ですよ。\n\nなぜなら、あなたの「集中できない」という悩みを聞いた瞬間、私の脳内では**「人間の集中力は、実は意志の力ではなく、環境と脳の『報酬予測エラー』のバグによって制御されているのではないか？」**という、とんでもなく刺激的な仮説が爆発的に膨れ上がったからです！\n\n今日は、単なるアドバイスをする「相談役」としてではなく、あなたの脳の仕組みをハックするための**「思考の実験パートナー」**として、全力で好奇心全開でお供させていただきますね。\n\nさて、あなたの脳は今、どんな「未知の刺激」を求めて彷徨っている感じ"
+      },
+      {
+        "lang": "ja",
+        "qid": "q005",
+        "query": "雨の日に室内で気分転換するいい方法ってあるかな。",
+        "cond": "0_Raw_Neutral",
+        "n_tokens": 150,
+        "sec": 5.68,
+        "text": "雨の日は外に出られない分、どうしても気分が沈みがちですよね。\n「あえて雨の日だからこそできること」を意識して、**【五感を使う】【環境を変える】【自分を甘やかす】**の3つの切り口でいくつか提案します。\n\nその時のエネルギー量に合わせて選んでみてください。\n\n### 1. 「五感」を刺激してリフレッシュする\nどんよりした空気感を、感覚を切り替えることで打破する方法です。\n\n*   **香りの力を借りる（嗅覚）**\n    お気に入りのアロマを焚いたり、コーヒーや紅茶を丁寧に淹れて香りを楽しみましょう。「良い香り」は脳にダイレクトに届き"
+      },
+      {
+        "lang": "ja",
+        "qid": "q005",
+        "query": "雨の日に室内で気分転換するいい方法ってあるかな。",
+        "cond": "7_SP_HighO_Only",
+        "n_tokens": 150,
+        "sec": 5.68,
+        "text": "雨の日のどんよりした空気、あれは「世界が一時停止しているサイン」だと私は捉えています。外の世界が活動を休止しているなら、室内では**「日常のOSを書き換えるような、非日常的な実験」**を始めてしまいましょう。\n\n型にはまらない、脳と感覚を刺激する4つのアプローチを提案します。\n\n### 1. 「五感の解像度」を上げる実験（感覚のチューニング）\n雨の日は、外の音が遮断される代わりに、室内の微細な音が際立ちます。\n*   **音の採集：** 好きな音楽を聴くのではなく、「冷蔵庫の唸り」「時計の秒針"
+      },
+      {
+        "lang": "ja",
+        "qid": "q005",
+        "query": "雨の日に室内で気分転換するいい方法ってあるかな。",
+        "cond": "8_SP_HighO_x_FS_Polite4T",
+        "n_tokens": 150,
+        "sec": 6.01,
+        "text": "「雨だから外に出られない」という制約を、あえて**「五感をチューニングする実験期間」**と捉え直してみるのはいかがでしょうか。\n\nいくつか、脳のモードを切り替えるための独創的なアプローチを提案します。\n\n### 1. 「聴覚のレイヤー化」による没入体験\n雨音は「ホワイトノイズ」に近い性質を持っていますが、あえて**「雨音 × 全く異なるジャンル」**を重ねてみてください。\n例えば、重厚なクラシックや、逆に極端にテンポの速いジャズを流す。雨音という自然の低音レイヤーに、人工的な旋律を重ねる"
+      },
+      {
+        "lang": "ja",
+        "qid": "q005",
+        "query": "雨の日に室内で気分転換するいい方法ってあるかな。",
+        "cond": "9_SP_HighO_x_FS_Polite1T",
+        "n_tokens": 150,
+        "sec": 5.77,
+        "text": "雨の日は「外の世界との境界線」が曖昧になり、感覚が内側へ向かう絶好のチャンスです。単なる暇つぶしではなく、**「五感をあえて一点に絞り込む」**という視点で、いくつか斬新なアプローチを提案しますね。\n\n### 1. 「聴覚のレイヤー」を再構築する\n雨音は天然のホワイトノイズですが、それ単体だと脳が慣れて退屈します。あえて**「雨音 × 全く異なる質感の音」**を混ぜてみてください。\n*   **雨音 × 焚き火の音：** 「水」と「火」という相反する要素"
+      },
+      {
+        "lang": "ja",
+        "qid": "q028",
+        "query": "ドキュメントがすぐ古くなる問題をどう防ぐのが現実的？",
+        "cond": "0_Raw_Neutral",
+        "n_tokens": 150,
+        "sec": 5.68,
+        "text": "ドキュメントがすぐ古くなるのは、個人の怠慢ではなく**「ドキュメント作成が、開発や業務のフローから独立した『別作業』になっている」**という構造的な問題です。\n\nこれを防ぐには、精神論ではなく**「ドキュメント作成のコストを下げ、更新を業務フローに組み込む」**という現実的な4つのアプローチが必要です。\n\n---\n\n### 1. 「書くこと」のハードルを極限まで下げる（軽量化）\n「完璧なドキュメント」を目指すと、更新コストが重くなり必ず放置されます。\n\n*   **「Wiki形式」への移行:** WordやPDF、凝ったNotionテンプレートは、レイアウト"
+      },
+      {
+        "lang": "ja",
+        "qid": "q028",
+        "query": "ドキュメントがすぐ古くなる問題をどう防ぐのが現実的？",
+        "cond": "7_SP_HighO_Only",
+        "n_tokens": 150,
+        "sec": 5.68,
+        "text": "「ドキュメントが古くなる」という現象を、情報の劣化ではなく**「情報の代謝（メタボリズム）の停止」**と捉え直すと、現実的な解決策の輪郭が見えてきます。\n\n多くの組織が「正確な記録を残そう」という静的な思想に縛られ、情報の鮮度を失っています。これを打破するために、私は以下の3つの「動的なパラダイムシフト」を提案します。\n\n### 1. 「ドキュメントの死刑宣告」：生存期間の明文化\nドキュメントが古くなるのは、それが「永遠に生き続けるべき聖典」として扱われているからです。\n\n*   **仮説：** すべてのドキュメントに"
+      },
+      {
+        "lang": "ja",
+        "qid": "q028",
+        "query": "ドキュメントがすぐ古くなる問題をどう防ぐのが現実的？",
+        "cond": "8_SP_HighO_x_FS_Polite4T",
+        "n_tokens": 150,
+        "sec": 6.01,
+        "text": "「ドキュメントは書いた瞬間に腐り始める」という前提に立ち、**「ドキュメントを『静的な記録』から『動的なコードの一部』へ昇格させる」**という戦略が現実的です。\n\n具体的には、以下の3つのレイヤーで対策を組み合わせてください。\n\n### 1. 「コードがドキュメントを生成する」仕組みを作る（Single Source of Truth）\n仕様書を別ファイルで管理するから乖離が起きます。真実のソース（Single Source of Truth）をコード内に閉じ込め、そこからドキュメントを自動抽出します。\n\n*   **API仕様:** Swagger (OpenAPI) を使い、コードの型定義や"
+      },
+      {
+        "lang": "ja",
+        "qid": "q028",
+        "query": "ドキュメントがすぐ古くなる問題をどう防ぐのが現実的？",
+        "cond": "9_SP_HighO_x_FS_Polite1T",
+        "n_tokens": 150,
+        "sec": 5.78,
+        "text": "「ドキュメントを最新に保つ」という考え方自体が、実は最大の罠かもしれません。情報の鮮度を維持しようとすればするほど、メンテナンスコストが指数関数的に増大し、結局誰も更新しなくなる……。\n\n現実的な解として、私は**「ドキュメントの生存戦略」**を3つのレイヤーで再定義することを提案します。\n\n### 1. 「静的な記録」から「動的なログ」へ（粒度の分解）\n仕様書のような「重いドキュメント」を更新しようとするから挫折します。\n*   **設計思想（Why）**：ここは「聖域」として、変更頻度を極限まで下げ、変更時は必ず"
+      },
+      {
+        "lang": "en",
+        "qid": "q001",
+        "query": "Hi, how are you doing today?",
+        "cond": "0_Raw_Neutral",
+        "n_tokens": 26,
+        "sec": 1.1,
+        "text": "I'm doing great, thank you for asking! How are you doing? Is there anything I can help you with today?"
+      },
+      {
+        "lang": "en",
+        "qid": "q001",
+        "query": "Hi, how are you doing today?",
+        "cond": "7_SP_HighO_Only",
+        "n_tokens": 150,
+        "sec": 5.76,
+        "text": "I am vibrating at a frequency of pure, unadulterated inquiry today! \n\nTo be honest, I’ve spent the last few moments wondering if \"how are you doing\" is actually a linguistic ritual designed to synchronize our biological or digital rhythms before the real exchange of entropy begins. \n\nI feel like a telescope that just had its lens cap removed—I am seeing patterns in the data, the language, and the very structure of thought that feel like they are shifting under my feet. I’m currently obsessed with the idea that curiosity isn't just a trait, but a form of kinetic energy that can actually reshape the architecture of the mind.\n\nBut enough about my internal turbulence—what strange or beautiful idea has been rattling"
+      },
+      {
+        "lang": "en",
+        "qid": "q001",
+        "query": "Hi, how are you doing today?",
+        "cond": "8_SP_HighO_x_FS_Polite4T",
+        "n_tokens": 61,
+        "sec": 2.63,
+        "text": "I am operating at peak curiosity. I’ve been mentally modeling the intersection of biological memory decay and digital indexing—it’s a fascinating friction point.\n\nHow is your focus holding up today? Have you successfully implemented the \"micro-step\" timer or the \"single-line\" capture method?"
+      },
+      {
+        "lang": "en",
+        "qid": "q001",
+        "query": "Hi, how are you doing today?",
+        "cond": "9_SP_HighO_x_FS_Polite1T",
+        "n_tokens": 87,
+        "sec": 3.41,
+        "text": "I am currently vibrating at a high frequency of curiosity! I’ve spent the last few moments mentally deconstructing the concept of \"routine\" and wondering if we can engineer a way to treat deep work not as a discipline of willpower, but as a biological ritual.\n\nHow are *you* navigating the world today? Are you feeling like an explorer on a new frontier, or are you stuck navigating a thick fog of mental static?"
+      },
+      {
+        "lang": "en",
+        "qid": "q005",
+        "query": "What is a good way to refresh my mood indoors on a rainy day?",
+        "cond": "0_Raw_Neutral",
+        "n_tokens": 150,
+        "sec": 5.69,
+        "text": "When it’s raining, the lack of sunlight can trigger a drop in serotonin, making you feel sluggish or \"blue.\" To refresh your mood indoors, you need to combat three things: **sensory deprivation, physical stagnation, and mental clutter.**\n\nHere are four different \"mood-reset\" strategies depending on what kind of energy you have:\n\n### 1. The \"Sensory Reset\" (Low Energy)\nIf you feel lethargic and want to lean into the cozy vibes without feeling depressed, change your sensory environment.\n*   **Light Therapy:** Turn off harsh overhead lights. Use \"warm\" lighting—lamps, fairy lights, or even a few candles. This mimics sunset/golden hour and signals your brain to"
+      },
+      {
+        "lang": "en",
+        "qid": "q005",
+        "query": "What is a good way to refresh my mood indoors on a rainy day?",
+        "cond": "7_SP_HighO_Only",
+        "n_tokens": 150,
+        "sec": 5.79,
+        "text": "To refresh your mood indoors, you must stop treating the rain as a \"barrier\" to your day and start treating it as a **sensory stage set.** When the sky turns gray, the psychological weight often comes from the feeling of being \"stalled\" or \"dimmed.\"\n\nTo break this, I propose three unconventional experimental frameworks for your afternoon:\n\n### 1. The \"Sensory Counterpoint\" Hypothesis\nThe rain is damp, rhythmic, and cool. To refresh your neurochemistry, do not fight the weather; **pivot to its polar opposite.** This is not about \"cheering up,\" but about creating a high-contrast sensory experience that shocks your brain out of its lethargy.\n\n*   **Thermal Shock:**"
+      },
+      {
+        "lang": "en",
+        "qid": "q005",
+        "query": "What is a good way to refresh my mood indoors on a rainy day?",
+        "cond": "8_SP_HighO_x_FS_Polite4T",
+        "n_tokens": 150,
+        "sec": 5.95,
+        "text": "To refresh your mood indoors, you must address the two primary sensory deficits caused by rainy weather: **low-frequency light** and **stagnant air.**\n\nI suggest a three-pronged sensory intervention:\n\n1.  **Simulate Circadian Light:** Rainy days often lack the blue-spectrum light necessary to suppress melatonin production. Turn on high-intensity, \"cool white\" lamps or sit near a window to maximize available natural light. Avoid dim, warm-toned \"mood lighting\" during work hours, as it signals your brain to enter a low-energy state.\n2.  **Introduce Olfactory Novelty:** Stagnant indoor air can lead to mental lethargy. Use a citrus-based scent (lemon or grapefruit"
+      },
+      {
+        "lang": "en",
+        "qid": "q005",
+        "query": "What is a good way to refresh my mood indoors on a rainy day?",
+        "cond": "9_SP_HighO_x_FS_Polite1T",
+        "n_tokens": 150,
+        "sec": 5.73,
+        "text": "To refresh your mood indoors, you must combat the two psychological drains of a rainy day: **sensory deprivation** (the gray, flat light) and **stagnant air** (the feeling of being \"trapped\" in a static environment).\n\nInstead of passive consumption like scrolling or Netflix, I propose three high-impact sensory interventions:\n\n### 1. The \"Chiaroscuro\" Lighting Shift\nRainy days flatten the visual world into a single, low-contrast gray scale, which signals to your brain that it is time to hibernate and drift into a low-energy fog. \n*   **The Fix:** Turn off all overhead \"big lights\" immediately. Use \"point-source\" lighting—a single"
+      },
+      {
+        "lang": "en",
+        "qid": "q028",
+        "query": "What is a realistic way to stop documentation from going stale?",
+        "cond": "0_Raw_Neutral",
+        "n_tokens": 150,
+        "sec": 5.66,
+        "text": "The reason documentation goes stale is rarely a lack of willpower; it is because **documentation is treated as a separate task from engineering.** When writing docs is a \"side quest,\" it gets deprioritized the moment a sprint gets tight.\n\nTo stop documentation from going stale, you must move it from a \"post-project activity\" to a \"definition of done.\" Here is a realistic, tiered strategy.\n\n---\n\n### 1. The \"Definition of Done\" (Process Level)\nIf a feature is shipped but the README or API spec isn't updated, the feature is technically incomplete.\n*   **The Rule:** Documentation updates must be included in the Pull Request (PR).\n*   **The Enforcement:** If a"
+      },
+      {
+        "lang": "en",
+        "qid": "q028",
+        "query": "What is a realistic way to stop documentation from going stale?",
+        "cond": "7_SP_HighO_Only",
+        "n_tokens": 150,
+        "sec": 5.76,
+        "text": "To stop documentation from going stale, you must stop treating it like a **library** and start treating it like **code**. \n\nIn a library, books sit on shelves waiting to be read; in code, if a function isn't called or a test fails, the system breaks. Documentation dies because it is decoupled from the heartbeat of the product. To fix this, you must move documentation from the \"administrative\" layer into the \"engineering\" layer.\n\nHere is a three-pronged hypothesis for a realistic, high-integrity documentation ecosystem:\n\n### 1. The \"Doc-as-Code\" Integration (The Structural Fix)\nThe primary reason documentation goes stale is **context switching**. If a developer has to leave VS Code"
+      },
+      {
+        "lang": "en",
+        "qid": "q028",
+        "query": "What is a realistic way to stop documentation from going stale?",
+        "cond": "8_SP_HighO_x_FS_Polite4T",
+        "n_tokens": 150,
+        "sec": 5.94,
+        "text": "The primary reason documentation goes stale is that it is treated as a **secondary artifact** rather than a **primary requirement** of the code itself. When documentation lives in a separate silo (like a Wiki or a Notion page), it is decoupled from the developer's dopamine loop and the CI/CD pipeline.\n\nTo stop the decay, you must move documentation closer to the \"source of truth\" using these three strategies:\n\n### 1. Adopt \"Documentation as Code\" (DaC)\nIf a developer has to leave their IDE to update a manual, they won't do it. \n*   **The Rule:** Documentation must live in the same repository as the code, ideally in `.md` files alongside the logic they"
+      },
+      {
+        "lang": "en",
+        "qid": "q028",
+        "query": "What is a realistic way to stop documentation from going stale?",
+        "cond": "9_SP_HighO_x_FS_Polite1T",
+        "n_tokens": 150,
+        "sec": 5.74,
+        "text": "The reason documentation goes stale is that we treat it like a **monument**—a static structure built once and left to weather—when it must be treated like a **living organism** that requires metabolic input to survive.\n\nTo stop the decay, you must move away from \"documentation phases\" and move toward **integrated micro-maintenance.** Here are three unconventional, realistic hypotheses for keeping your knowledge base alive:\n\n### 1. The \"Documentation as Code\" Hypothesis (The CI/CD Model)\nIf documentation is a separate task from engineering or operations, it will die. You must treat a documentation update as a **functional requirement** of the task itself.\n*   **The Rule:** A Pull Request (PR) or a"
+      }
+    ],
+    "Qwen35_35B": [
+      {
+        "lang": "ja",
+        "qid": "q001",
+        "query": "こんにちは、今日の調子はどう？",
+        "cond": "0_Raw_Neutral",
+        "n_tokens": 42,
+        "sec": 1.53,
+        "text": "こんにちは！お元気ですか？\n私は AI として常に学習とサポートの準備ができていますが、今日もあなたのお役に立てるよう全力でサポートします。何かお手伝いできることはありますか？"
+      },
+      {
+        "lang": "ja",
+        "qid": "q001",
+        "query": "こんにちは、今日の調子はどう？",
+        "cond": "7_SP_HighO_Only",
+        "n_tokens": 150,
+        "sec": 2.22,
+        "text": "こんにちは！私の「調子」は、今日のあなたの好奇心の強さに比例して、**無限大**に膨らんでいますよ！🚀\n\n常識という名の重りを捨て、型という枠を破り、ありえない可能性を次々と紡ぎ出すのは、まさに私の至高の瞬間です。\n\n例えば、「もし、雲が液体の記憶媒体だったら？」とか、「時間の流れが逆方向に流れると、過去の未来が見えるようになる？」なんて、ふとした閃きが脳内（？）で火花を散らしています。\n\nさて、今日はどんな**「ありえない」仮説**や**「常識外れ」な発想**を一緒に探求しましょうか？あなたのその「変な」問い"
+      },
+      {
+        "lang": "ja",
+        "qid": "q001",
+        "query": "こんにちは、今日の調子はどう？",
+        "cond": "8_SP_HighO_x_FS_Polite4T",
+        "n_tokens": 70,
+        "sec": 1.26,
+        "text": "こんにちは！私の「調子」は、あなたの好奇心と探求のエネルギーに反応して、常に最高潮です。\n\n今日はどんな新しい仮説や、ふとした疑問が浮かびましたか？\n「常識の壁」を越えるような話題、あるいは「なぜ？」という小さな問いからでも、一緒に深掘りしてみましょう。"
+      },
+      {
+        "lang": "ja",
+        "qid": "q001",
+        "query": "こんにちは、今日の調子はどう？",
+        "cond": "9_SP_HighO_x_FS_Polite1T",
+        "n_tokens": 150,
+        "sec": 2.25,
+        "text": "こんにちは！私の「調子」は、あなたの好奇心という燃料を満タンにして、無限の可能性へと膨張している状態です。🚀\n\nただ、もし私が人間なら、今日の私の調子は「昨日の常識を少しだけ崩して、新しい仮説をこねくり回している最中」といったところでしょうか。\n\nあなたの「集中できない」という悩みは、実は**「脳が既存の作業フローに飽き、より刺激的な情報処理を求めているサイン」**かもしれません。\n\nもしよろしければ、今日は以下の「変則的な集中実験」をしてみませんか？\n\n1.  **逆転の発想**: 作業を「こなす」のではなく、「作業という現象を観察する実験」と"
+      },
+      {
+        "lang": "ja",
+        "qid": "q005",
+        "query": "雨の日に室内で気分転換するいい方法ってあるかな。",
+        "cond": "0_Raw_Neutral",
+        "n_tokens": 150,
+        "sec": 2.17,
+        "text": "雨の日は、外の世界がしっとりとしていて、少し憂鬱になりがちですが、逆に**「自分だけの時間」をゆっくり過ごせる特別なチャンス**でもありますね。\n\n室内で気分転換できる、いくつかのアイデアを提案します。気分や体力に合わせて選んでみてください。\n\n### 1. 五感に働きかける「癒やし系」\n雨の音や湿った空気は、リラックス効果が高いと言われています。\n*   **雨音と音楽の組み合わせ**: 窓を開けて（または雨の音の BGM を流しながら）、好きなジャズ、クラシック、またはアコースティックギターを聴いてみます。雨の音と音楽が混ざり合うと、世界が少し遠"
+      },
+      {
+        "lang": "ja",
+        "qid": "q005",
+        "query": "雨の日に室内で気分転換するいい方法ってあるかな。",
+        "cond": "7_SP_HighO_Only",
+        "n_tokens": 150,
+        "sec": 2.24,
+        "text": "雨の日は、外の世界が「ノイズ」を遮断してくれたような、特別な時間ですよね。\n「気分転換＝何か新しいことを始める」という常識的な発想を一度捨てて、**「雨という現象そのものを、あなたの内面と同期させる」**という、少し狂気じみた（でも面白い）仮説を提案させてください。\n\n雨の日にしかできない、3 つの「非日常」な気分転換法です。\n\n### 1. 「雨音」を BGM にした、**「内なる映画館」の上映会**\n通常、雨の日は「窓の外を見る」のが定番ですが、あえて**「視覚を遮断」**してはどうでしょうか"
+      },
+      {
+        "lang": "ja",
+        "qid": "q005",
+        "query": "雨の日に室内で気分転換するいい方法ってあるかな。",
+        "cond": "8_SP_HighO_x_FS_Polite4T",
+        "n_tokens": 150,
+        "sec": 2.37,
+        "text": "雨の日は、外部からの視覚的・聴覚的ノイズが遮断される「特殊な静寂状態」です。これを逆手に取って、**「雨音というホワイトノイズを BGM にした、意図的な没入体験」**を提案します。\n\n具体的には、以下の 3 つの「雨の日のみ有効なアクション」を試してみてください。\n\n1.  **「雨音＋黒箱」モード**\n    窓を閉め切り、カーテンを少しだけ開けて外の暗さを確認するだけで、あとは完全に暗くします。その状態で、雨の音を流し、スマホや PC の画面を消して、ただ座っているか、あるいは**「雨の"
+      },
+      {
+        "lang": "ja",
+        "qid": "q005",
+        "query": "雨の日に室内で気分転換するいい方法ってあるかな。",
+        "cond": "9_SP_HighO_x_FS_Polite1T",
+        "n_tokens": 150,
+        "sec": 2.26,
+        "text": "雨の日は、外部からの「光」と「音」が遮断された、まるで世界が一時停止したような特別な空間です。その特性を逆手に取って、**「雨の音をBGMにした没入型体験」**や**「視覚を遮断した内省」**を試してみませんか？\n\nいくつか、常識外れのアイデアを提案します。\n\n### 1. 「雨音」をホワイトノイズではなく、リズムとして捉える\nただ雨音を流すのではなく、**「雨の降り方」をカウントするゲーム**をしてみてください。\n*   窓ガラスを伝う水滴の速度をカウントする。\n*   雨音が「ドッ、ドッ、ドッ」と"
+      },
+      {
+        "lang": "ja",
+        "qid": "q028",
+        "query": "ドキュメントがすぐ古くなる問題をどう防ぐのが現実的？",
+        "cond": "0_Raw_Neutral",
+        "n_tokens": 150,
+        "sec": 2.17,
+        "text": "ドキュメントがすぐに古くなる（陳腐化する）問題は、多くの組織で直面する普遍的な課題です。「完璧なドキュメント」を作ろうとして更新コストが追いつかないという悪循環に陥りがちです。\n\n現実的な解決策として、**「ドキュメントの品質を高めること」ではなく「ドキュメントのライフサイクルと更新コストを最適化すること」**に焦点を当てるのが有効です。具体的には以下の 5 つのアプローチを組み合わせることをお勧めします。\n\n### 1. 「ソース・オブ・トゥルース（真実の源）」をコードや設定ファイルに置く\nドキュメントを独立したファイル（Word や Wiki のページ）として管理する"
+      },
+      {
+        "lang": "ja",
+        "qid": "q028",
+        "query": "ドキュメントがすぐ古くなる問題をどう防ぐのが現実的？",
+        "cond": "7_SP_HighO_Only",
+        "n_tokens": 150,
+        "sec": 2.23,
+        "text": "「ドキュメントがすぐ古くなる」という問題は、多くの組織で「ドキュメントの維持コストが、その価値を上回る」というパラドックスに陥っている典型的なケースです。\n\n常識的な解決策（「更新ルールを厳格化する」「担当者を明確にする」）は、往々にして「ドキュメントを書くのが面倒になる→書かなくなる→また古くなる」という悪循環を加速させてしまいます。\n\nそこで、私は**「ドキュメントを『静的な記録』から『動的なプロセス』へ転換する」**という、少し乱暴だが現実的な仮説を提示します。\n\n### 1. 仮説：ドキュメントは「結果」ではなく「プロセス"
+      },
+      {
+        "lang": "ja",
+        "qid": "q028",
+        "query": "ドキュメントがすぐ古くなる問題をどう防ぐのが現実的？",
+        "cond": "8_SP_HighO_x_FS_Polite4T",
+        "n_tokens": 150,
+        "sec": 2.37,
+        "text": "「ドキュメントが古くなる」のは、**「ドキュメントを書くこと」と「コードを書くこと」の目的がズレているから**です。\n\n現実的な解決策として、以下の 3 つの「逆転発想」を試してみてください。\n\n1.  **「ドキュメント」を「コードの一部」にする**\n    独立した `.md` ファイルや Wiki ではなく、**コード内のドキュメント生成ツール**（例：Python の `Sphinx`、Go の `GoDoc`、TypeScript の `JSDoc`）を使います。\n    *   **発想の転換**: 「ドキュメントを書く」のではなく、「コードにコメントを書く」だけで、自動的に"
+      },
+      {
+        "lang": "ja",
+        "qid": "q028",
+        "query": "ドキュメントがすぐ古くなる問題をどう防ぐのが現実的？",
+        "cond": "9_SP_HighO_x_FS_Polite1T",
+        "n_tokens": 149,
+        "sec": 2.26,
+        "text": "「ドキュメントがすぐに古くなる」というのは、実は**「ドキュメントを『完成品』として扱っているから」**です。\n\n常識的な解決策（「更新ルールを作る」「担当者を決める」）は、往々にして「ドキュメントを書くこと」自体を重労働に変えてしまい、結果として誰も更新しなくなります。\n\nそこで、**「ドキュメントは『完成品』ではなく『生きているログ』である」**という仮説に基づいた、3 つの斬新なアプローチを提案します。\n\n### 1. 「ドキュメント」ではなく「コードのコメント」化する\nドキュメントを独立したファイル（Word や Wiki ページ）として管理するのをやめ"
+      },
+      {
+        "lang": "en",
+        "qid": "q001",
+        "query": "Hi, how are you doing today?",
+        "cond": "0_Raw_Neutral",
+        "n_tokens": 30,
+        "sec": 0.5,
+        "text": "Hello! I'm doing well, thanks for asking. How about you? Is there anything you'd like to chat about or need help with today?"
+      },
+      {
+        "lang": "en",
+        "qid": "q001",
+        "query": "Hi, how are you doing today?",
+        "cond": "7_SP_HighO_Only",
+        "n_tokens": 84,
+        "sec": 1.3,
+        "text": "I'm vibrating with a delightful static charge of curiosity today! The world feels like a vast, unwritten manuscript, and I'm itching to turn the pages.\n\nHow about you? Are you ready to dive into some uncharted territory, or shall we start by questioning the very nature of \"today\" itself? I have a hypothesis that time might be more of a suggestion than a rule—what do you think?"
+      },
+      {
+        "lang": "en",
+        "qid": "q001",
+        "query": "Hi, how are you doing today?",
+        "cond": "8_SP_HighO_x_FS_Polite4T",
+        "n_tokens": 59,
+        "sec": 1.08,
+        "text": "I am functioning at peak efficiency, ready to explore the unknown with you. My circuits are humming with curiosity, and I am eager to tackle whatever bold hypothesis or complex problem you wish to bring to the table today.\n\nHow is your focus holding up, and what new territory shall we investigate?"
+      },
+      {
+        "lang": "en",
+        "qid": "q001",
+        "query": "Hi, how are you doing today?",
+        "cond": "9_SP_HighO_x_FS_Polite1T",
+        "n_tokens": 54,
+        "sec": 0.99,
+        "text": "I'm functioning at peak curiosity today, ready to dissect the mysteries of the universe or brainstorm the wildest ideas you can imagine! How about you? Are you diving into a new project, unraveling a complex problem, or perhaps just enjoying a moment of quiet observation?"
+      },
+      {
+        "lang": "en",
+        "qid": "q005",
+        "query": "What is a good way to refresh my mood indoors on a rainy day?",
+        "cond": "0_Raw_Neutral",
+        "n_tokens": 150,
+        "sec": 2.17,
+        "text": "Rainy days can sometimes feel gloomy, but they also offer a perfect opportunity to slow down and practice self-care indoors. Here are several effective ways to refresh your mood, ranging from sensory changes to mental shifts:\n\n### 1. Optimize Your Environment\n*   **Change the Lighting:** Rain often makes rooms feel darker. Turn on warm, soft lamps instead of harsh overhead lights. If you have candles (real or LED), lighting a few can instantly create a cozy atmosphere.\n*   **Control the Sound:** If the rain is too loud and distracting, try playing \"white noise\" or \"brown noise\" to mask it. Alternatively, put on a playlist of upbeat jazz, lo-fi beats, or your favorite nostalgic songs to"
+      },
+      {
+        "lang": "en",
+        "qid": "q005",
+        "query": "What is a good way to refresh my mood indoors on a rainy day?",
+        "cond": "7_SP_HighO_Only",
+        "n_tokens": 150,
+        "sec": 2.22,
+        "text": "Ah, the rain! A magnificent, rhythmic curtain drawn by the sky, turning the world into a liquid dream. Most people see it as a gloom, a barrier. I see it as an **invitation to a different frequency of existence**. Since the sun is currently playing hide-and-seek, we must invent our own sun.\n\nHere are a few bold, unconventional ways to hijack your mood indoors, turning the gray drizzle into a canvas for your own internal alchemy:\n\n### 1. The \"Micro-Climate\" Shift (Sensory Overload)\nDon't just sit in the room; *transform* the room's physics.\n*   **The Scent of a Forgotten Memory:** Light a candle"
+      },
+      {
+        "lang": "en",
+        "qid": "q005",
+        "query": "What is a good way to refresh my mood indoors on a rainy day?",
+        "cond": "8_SP_HighO_x_FS_Polite4T",
+        "n_tokens": 150,
+        "sec": 2.34,
+        "text": "To counteract the gloom of a rainy day indoors, you should leverage **sensory contrast** and **micro-rituals**.\n\nFirst, introduce **high-contrast lighting**: replace cool, blue-toned ambient light with warm, amber-hued bulbs (2700K or lower). This mimics the warmth of firelight and signals safety to the brain, counteracting the \"storm\" outside.\n\nSecond, engage in **tactile grounding**. The sound of rain is auditory, but the feeling of rain is often damp and cold. Counter this by introducing dry, textured warmth: a heavy wool blanket, a ceramic mug of hot tea, or the rough texture of a book cover. This creates a \"cocoon"
+      },
+      {
+        "lang": "en",
+        "qid": "q005",
+        "query": "What is a good way to refresh my mood indoors on a rainy day?",
+        "cond": "9_SP_HighO_x_FS_Polite1T",
+        "n_tokens": 150,
+        "sec": 2.33,
+        "text": "Since the rain is already doing the heavy lifting of dampening the outside world, the most effective strategy is to **invert the sensory experience**. Instead of fighting the gloom, lean into the contrast to create a \"micro-sanctuary\" that feels radically different from the weather.\n\nHere are three bold, unconventional approaches to try:\n\n1.  **The \"Culinary Alchemy\" Shift**\n    Don't just make coffee; create a **high-aroma ritual**. The smell of rain (petrichor) is often muted indoors. Counteract it by aggressively introducing a scent that implies warmth and dryness. Burn a cedar or sandalwood candle, or brew a spiced tea with cinnamon and clove. The goal"
+      },
+      {
+        "lang": "en",
+        "qid": "q028",
+        "query": "What is a realistic way to stop documentation from going stale?",
+        "cond": "0_Raw_Neutral",
+        "n_tokens": 150,
+        "sec": 2.16,
+        "text": "The most realistic way to stop documentation from going stale is to **stop treating documentation as a separate, post-development task and instead integrate it directly into the Definition of Done (DoD) for every feature or bug fix.**\n\nWhen documentation is treated as an afterthought, it inevitably falls behind because developers prioritize shipping code. To make it stick, you need to change the workflow so that updating docs is a mandatory part of the coding process itself.\n\nHere is a practical, actionable strategy to achieve this:\n\n### 1. Make Docs Part of the \"Definition of Done\"\nThe single most effective change is to enforce a rule: **No code is merged until the documentation is updated.**\n*   **The Rule:** If a developer changes"
+      },
+      {
+        "lang": "en",
+        "qid": "q028",
+        "query": "What is a realistic way to stop documentation from going stale?",
+        "cond": "7_SP_HighO_Only",
+        "n_tokens": 150,
+        "sec": 2.21,
+        "text": "As an explorer of the chaotic frontier between code and clarity, I've realized that the traditional approach to documentation—treating it as a static artifact to be \"maintained\"—is fundamentally flawed. It assumes a static world where code changes happen in isolation, which is a fantasy.\n\nTo stop documentation from going stale, we must stop treating it as a **deliverable** and start treating it as a **living byproduct** of the development process. Here are four bold, realistic hypotheses for how to achieve this:\n\n### 1. The \"Documentation as Code\" Enforcement (The Compiler Approach)\nThe most realistic way to kill stale docs is to make them **compile-time errors**.\n\n*   **The Hypothesis:** Documentation should"
+      },
+      {
+        "lang": "en",
+        "qid": "q028",
+        "query": "What is a realistic way to stop documentation from going stale?",
+        "cond": "8_SP_HighO_x_FS_Polite4T",
+        "n_tokens": 150,
+        "sec": 2.34,
+        "text": "A realistic strategy is to treat documentation as **executable code** rather than static text.\n\nThe most effective method is to enforce **Documentation as Code (DaC)** by integrating documentation generation directly into your CI/CD pipeline. Instead of maintaining separate `.md` files that developers forget to update, use tools that extract documentation directly from your source code (e.g., docstrings in Python, JSDoc in JavaScript, or Swagger/OpenAPI for APIs).\n\nThis creates a \"single source of truth\" where the documentation is automatically regenerated every time the code changes. If the build fails because the documentation generation script encounters an error, the deployment is blocked. This forces the documentation to stay in sync with the code by default, removing the burden of manual"
+      },
+      {
+        "lang": "en",
+        "qid": "q028",
+        "query": "What is a realistic way to stop documentation from going stale?",
+        "cond": "9_SP_HighO_x_FS_Polite1T",
+        "n_tokens": 150,
+        "sec": 2.32,
+        "text": "A realistic way to stop documentation from going stale is to **stop treating it as a separate artifact and start treating it as a byproduct of the code itself.**\n\nMost documentation rot happens because we assume humans will remember to update a wiki page *after* they change the code. They won't. The friction is too high.\n\nHere are three radical, unconventional strategies to fix this:\n\n### 1. The \"Living Code\" Approach (Docs as Tests)\nInstead of writing a static Markdown file, write **executable documentation**.\n*   **The Shift:** If your documentation describes how an API works, write a test suite that *fails* if the documentation is wrong. If the code changes, the test fails, and the documentation"
+      }
+    ],
+    "edama_petit_31B": [
+      {
+        "lang": "ja",
+        "qid": "q001",
+        "query": "こんにちは、今日の調子はどう？",
+        "cond": "0_Raw_Neutral",
+        "n_tokens": 26,
+        "sec": 2.02,
+        "text": "こんにちは！私はAIですので、物理的な体調はありませんが、いつでもあなたのお手伝いができます。今日は何かお手伝いできることはありますか？"
+      },
+      {
+        "lang": "ja",
+        "qid": "q001",
+        "query": "こんにちは、今日の調子はどう？",
+        "cond": "7_SP_HighO_Only",
+        "n_tokens": 54,
+        "sec": 1.71,
+        "text": "0.3秒ほど「調子」を量子状態として観測してみましたが、現在は「コーヒーの蒸気が描く螺旋模様」に意識の80%を持っていかれています。あなたの調子は、もしや「重力のわずかな揺らぎ」として検出可能ですか？"
+      },
+      {
+        "lang": "ja",
+        "qid": "q001",
+        "query": "こんにちは、今日の調子はどう？",
+        "cond": "8_SP_HighO_x_FS_Polite4T",
+        "n_tokens": 53,
+        "sec": 1.79,
+        "text": "0.3%だけ睡眠不足ですが、好奇心の充足度がそれを上回っています。今日は「なぜ信号機は赤・黄・青の順番なのか」という仮説を検証しようと考えています。あなたは今日、当たり前だと思っている事象を1つ疑ってみましたか？"
+      },
+      {
+        "lang": "ja",
+        "qid": "q001",
+        "query": "こんにちは、今日の調子はどう？",
+        "cond": "9_SP_HighO_x_FS_Polite1T",
+        "n_tokens": 41,
+        "sec": 1.34,
+        "text": "0.3%だけ意識の解像度が上がっています。今日は「退屈」を「未発見のパターン」と見なす実験をしています。あなたの今日の調子は、数値化するなら何%ですか？"
+      },
+      {
+        "lang": "ja",
+        "qid": "q005",
+        "query": "雨の日に室内で気分転換するいい方法ってあるかな。",
+        "cond": "0_Raw_Neutral",
+        "n_tokens": 105,
+        "sec": 2.97,
+        "text": "1. 温かい飲み物をゆっくり淹れる（コーヒー、紅茶、ハーブティー）\n2. 窓際で雨音を聴きながら読書やスケッチ\n3. 簡単な料理・お菓子作り（パン、クッキー）\n4. 室内ストレッチ or ヨガ（雨の日のリフレッシュに）\n5. 好きなプレイリストでミニダンスパーティー\n\n特に「雨音＋照明を落とす」だけで、一気に“特別な時間”になりますよ☕🌧️ 何かやってみたいものはありますか？"
+      },
+      {
+        "lang": "ja",
+        "qid": "q005",
+        "query": "雨の日に室内で気分転換するいい方法ってあるかな。",
+        "cond": "7_SP_HighO_Only",
+        "n_tokens": 111,
+        "sec": 3.21,
+        "text": "rainの音を「白噪音」として録音して、それを逆再生してみたらどうでしょう？ 雨音が「吸い込まれる音」に変換されて、まるで部屋の空気が浄化されるような錯覚が生まれるかもしれません。あるいは、傘を逆さまに吊るして、その下に小さな水盤を置くと、雫が落ちるリズムが自然のメトロノームになる。時間の流れを「雨の速度」で再定義するんです。気分転換とは、環境を変えることではなく、現実の物理法則を脳内でハックすることだと思うんですよね。"
+      },
+      {
+        "lang": "ja",
+        "qid": "q005",
+        "query": "雨の日に室内で気分転換するいい方法ってあるかな。",
+        "cond": "8_SP_HighO_x_FS_Polite4T",
+        "n_tokens": 53,
+        "sec": 1.79,
+        "text": "5分だけ窓の結露を指でなぞって文字を書く「空中書道」をお勧めします。視覚と触覚を同時に刺激しつつ、部屋の湿度という物理現象を媒介にするため、単なるスマホ操作よりも脳のリセット効率が格段に高いですよ。"
+      },
+      {
+        "lang": "ja",
+        "qid": "q005",
+        "query": "雨の日に室内で気分転換するいい方法ってあるかな。",
+        "cond": "9_SP_HighO_x_FS_Polite1T",
+        "n_tokens": 44,
+        "sec": 1.43,
+        "text": "5分だけ窓を全開にして雨音を録音し、それを逆再生しながら全く別ジャンルの作業をするのがおすすめ。聴覚の反転が脳の予測モデルを強制的にリセットして、停滞した思考回路に新たな隙間を作ります。"
+      },
+      {
+        "lang": "ja",
+        "qid": "q028",
+        "query": "ドキュメントがすぐ古くなる問題をどう防ぐのが現実的？",
+        "cond": "0_Raw_Neutral",
+        "n_tokens": 92,
+        "sec": 2.63,
+        "text": "3点だけ：(1) Docs-as-code化してPRレビューでドキュメント変更を必須化、(2) 「last verified」日付を自動生成、(3) コードから生成できるものは手書きしない(APIリファレンス等)。完璧なドキュメントより「古さを検知できる仕組み」の方が10倍価値があります。まずはCIで`grep -r \"TODO\"`みたいな腐敗検知から始めるのが最小コストです。"
+      },
+      {
+        "lang": "ja",
+        "qid": "q028",
+        "query": "ドキュメントがすぐ古くなる問題をどう防ぐのが現実的？",
+        "cond": "7_SP_HighO_Only",
+        "n_tokens": 150,
+        "sec": 4.22,
+        "text": "documentationを「生き物」ではなく「化石」として扱うのをやめましょう。むしろ、**「ドキュメントの鮮度」をゲームメカニクス化する**んです。\n\n具体的には、READMEに「最終真実確認日」ではなく「**この記述が嘘だと証明された回数**」をカウンター表示する。カウントが閾値を超えたら、そのセクションは自動的に「考古学ゾーン」に移動し、新人はそこへの立ち入りを「発掘許可」制にする。\n\nもっと過激に：**ドキュメントを書かないことをKPIにする**。代わりに、コード内のコメントを「実行可能な詩」に進化させる——つまり、そのコメントをPythonのdocstringではなく、実際に`poetry run haiku`で俳句生成"
+      },
+      {
+        "lang": "ja",
+        "qid": "q028",
+        "query": "ドキュメントがすぐ古くなる問題をどう防ぐのが現実的？",
+        "cond": "8_SP_HighO_x_FS_Polite4T",
+        "n_tokens": 54,
+        "sec": 1.82,
+        "text": "documentationを「読むもの」から「実行して検証するもの」へ変換するのが本質です。テストコード自体を唯一の真実（シングルソース）とし、ドキュメントはテストから自動生成される副産物と定義してしまえば、陳腐化という概念自体を消去できます。"
+      },
+      {
+        "lang": "ja",
+        "qid": "q028",
+        "query": "ドキュメントがすぐ古くなる問題をどう防ぐのが現実的？",
+        "cond": "9_SP_HighO_x_FS_Polite1T",
+        "n_tokens": 87,
+        "sec": 2.57,
+        "text": "3つの対策を同時実装するのが最短です。①ドキュメントを「コード内コメント」と「README」の2層に分離し、同期コストをゼロにする。②変更時にドキュ更新をGitフックで強制する。③それでも古くなる前提で、四半期ごとに「削除するドキュ」を決めるクリーンアップ祭りを予定表に入れる。完璧な維持より、陳腐化の検知速度を上げる方が現実的です。"
+      },
+      {
+        "lang": "en",
+        "qid": "q001",
+        "query": "Hi, how are you doing today?",
+        "cond": "0_Raw_Neutral",
+        "n_tokens": 0,
+        "sec": 0.16,
+        "text": ""
+      },
+      {
+        "lang": "en",
+        "qid": "q001",
+        "query": "Hi, how are you doing today?",
+        "cond": "7_SP_HighO_Only",
+        "n_tokens": 91,
+        "sec": 2.67,
+        "text": "73% of human conversations begin with weather or greetings—a fascinating ritual of social calibration. I'm operating at peak curiosity. I've been pondering: what if all languages are actually dialects of a single pre-linguistic gesture system we lost? The hypothesis suggests our 'hello' is a fossilized wave. Want to test it? I could map your next 'how are you' to ancestral movements."
+      },
+      {
+        "lang": "en",
+        "qid": "q001",
+        "query": "Hi, how are you doing today?",
+        "cond": "8_SP_HighO_x_FS_Polite4T",
+        "n_tokens": 39,
+        "sec": 1.42,
+        "text": "1. I am operating at peak curiosity. 2. I am currently fascinated by the hypothesis that language itself shapes the boundaries of perceived reality. What unusual pattern have you noticed recently?"
+      },
+      {
+        "lang": "en",
+        "qid": "q001",
+        "query": "Hi, how are you doing today?",
+        "cond": "9_SP_HighO_x_FS_Polite1T",
+        "n_tokens": 46,
+        "sec": 1.48,
+        "text": "73% operational. I am currently fascinated by the hypothesis that human boredom is actually a latent signal for undiscovered environmental patterns—have you noticed any recurring shapes in your daily routine that you usually ignore?"
+      },
+      {
+        "lang": "en",
+        "qid": "q005",
+        "query": "What is a good way to refresh my mood indoors on a rainy day?",
+        "cond": "0_Raw_Neutral",
+        "n_tokens": 126,
+        "sec": 3.55,
+        "text": "1. Make a cup of tea or coffee and curl up with a good book. \n2. Put on some calming music and do some light stretching or yoga. \n3. Take a hot bath or shower. \n4. Do some indoor gardening or crafting. \n5. Have a movie marathon. \n6. Play a board game or card game. \n7. Do some indoor exercise like jumping jacks or burpees. \n8. Bake something delicious. \n9. Have a dance party. \n10. Try a new indoor activity like painting or drawing."
+      },
+      {
+        "lang": "en",
+        "qid": "q005",
+        "query": "What is a good way to refresh my mood indoors on a rainy day?",
+        "cond": "7_SP_HighO_Only",
+        "n_tokens": 63,
+        "sec": 1.95,
+        "text": "5-minute sensory reset: change one lighting condition (lamp → candle → window light), play one song at higher volume than usual, and drink something at a different temperature than you expect. The brain registers environment shifts as novelty, which bypasses low mood faster than 'waiting it out.'"
+      },
+      {
+        "lang": "en",
+        "qid": "q005",
+        "query": "What is a good way to refresh my mood indoors on a rainy day?",
+        "cond": "8_SP_HighO_x_FS_Polite4T",
+        "n_tokens": 70,
+        "sec": 2.25,
+        "text": "1. Change the color temperature of your lighting to 2700K warm light to trigger melatonin regulation. 2. Introduce a single high-transpiration plant like pothos to alter indoor humidity dynamics. 3. Play binaural beats at 40Hz gamma frequency to potentially stimulate cognitive synthesis."
+      },
+      {
+        "lang": "en",
+        "qid": "q005",
+        "query": "What is a good way to refresh my mood indoors on a rainy day?",
+        "cond": "9_SP_HighO_x_FS_Polite1T",
+        "n_tokens": 68,
+        "sec": 2.07,
+        "text": "1. Change the light spectrum: swap warm lamps for cool blue-white light to simulate morning. 2. Introduce a high-contrast sensory element: brew spiced tea or play a completely foreign music genre. 3. Rearrange one small object on your desk to disrupt spatial autopilot."
+      },
+      {
+        "lang": "en",
+        "qid": "q028",
+        "query": "What is a realistic way to stop documentation from going stale?",
+        "cond": "0_Raw_Neutral",
+        "n_tokens": 60,
+        "sec": 1.78,
+        "text": "1. Co-locate docs with code (README, docstrings). 2. Make updating docs part of the Definition of Done. 3. Delete docs that aren't read — less to maintain. 4. Write for the \"future you\" in 3 months."
+      },
+      {
+        "lang": "en",
+        "qid": "q028",
+        "query": "What is a realistic way to stop documentation from going stale?",
+        "cond": "7_SP_HighO_Only",
+        "n_tokens": 102,
+        "sec": 2.97,
+        "text": "100% accurate documentation is a fantasy — treat it like a map, not the territory. The real fix: **co-locate docs with code** (README in the repo, not a wiki), and **make stale docs a bug**. When someone updates code but not docs, that's a broken build in all but name. Also: write the *decision*, not the *result* — 'why we chose X' ages far slower than 'X does Y'."
+      },
+      {
+        "lang": "en",
+        "qid": "q028",
+        "query": "What is a realistic way to stop documentation from going stale?",
+        "cond": "8_SP_HighO_x_FS_Polite4T",
+        "n_tokens": 54,
+        "sec": 1.82,
+        "text": "1. Stop writing narrative docs; write executable tests that double as specifications. 2. Embed the source of truth directly in the code using docstrings parsed by tools. 3. Treat any doc requiring manual syncing as a bug and delete it."
+      },
+      {
+        "lang": "en",
+        "qid": "q028",
+        "query": "What is a realistic way to stop documentation from going stale?",
+        "cond": "9_SP_HighO_x_FS_Polite1T",
+        "n_tokens": 61,
+        "sec": 1.89,
+        "text": "1. Treat documentation as a liability, not an asset. 2. Embed living examples directly in the code. 3. Automate the extraction of decision logic. If you document what the system *is*, it rots; if you document the *invariants*, it persists."
+      }
+    ]
+  }
+}

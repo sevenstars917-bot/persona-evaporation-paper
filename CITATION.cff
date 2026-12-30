@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "If you use this report, dataset, or code, please cite it as below."
 type: software
-title: "One-Turn Persona Evaporation, Memory-Slot Framing, and Pragmatic Markers: A Cross-Lingual Layer-26 Linear Probe Study of Gemma-4-26B-A4B"
+title: "One-Turn Persona Evaporation, Cross-Architecture Retention, and Dominant-Attractor Looping: A Cross-Lingual Linear Probe & Generation Study"
 authors:
   - name: "Tamakoro"
     affiliation: "Independent Researcher"
-date-released: 2026-12-20
-version: "1.0.0"
+date-released: 2026-12-30
+version: "2.0.0"
 doi: 10.5281/zenodo.25441096
 license: MIT
 repository-code: "https://github.com/sevenstars917-bot/persona-evaporation-paper"
@@ -19,3 +19,7 @@ keywords:
   - agent memory
   - cross-lingual
   - gemma-4
+  - recurrent-depth
+  - mamba-2
+  - gated-deltanet
+  - probe-orthogonalization
