@@ -1,10 +1,10 @@
 # One-Turn Persona Evaporation and Memory-Slot Framing
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25441096.svg)](https://doi.org/10.5281/zenodo.25441096)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25441095.svg)](https://doi.org/10.5281/zenodo.25441095)
 
 > Measuring Internal Personality Shifts (Big Five: O/C/E/A/N), Cross-Architecture System-Prompt Retention, Dominant-Attractor Looping, and Free-Generation Correspondence across Japanese and English ($N=200$).
 
-**Status**: `v2.0.0` (Includes all `v1.0.0` $N=200$ experiments plus cross-architecture $N=200$ replication across `Gemma-4-26B` SWA, `Looped-Gemma-4` $T=3$, `Qwen3.5-35B` Gated DeltaNet, and `edama-petit-31B` Mamba-2 Hybrid, leakage-free probe orthogonalization, 96 free-generation checks, 60 Holm-corrected v2 tests, and 6 publication-ready 300 DPI figures).
+**Status**: `v2.0.0` (Concept DOI / always latest: [`10.5281/zenodo.25441095`](https://doi.org/10.5281/zenodo.25441095) · Version `v2.0.0` DOI: [`10.5281/zenodo.25780550`](https://doi.org/10.5281/zenodo.25780550) · `v1.0.0` DOI: [`10.5281/zenodo.25441096`](https://doi.org/10.5281/zenodo.25441096)) — Includes all `v1.0.0` $N=200$ experiments plus cross-architecture $N=200$ replication across `Gemma-4-26B` SWA, `Looped-Gemma-4` $T=3$, `Qwen3.5-35B` Gated DeltaNet, and `edama-petit-31B` Mamba-2 Hybrid, leakage-free probe orthogonalization, 96 free-generation checks, 60 Holm-corrected v2 tests, and 6 publication-ready 300 DPI figures.
 
 - **Technical Report (English)**: [`paper/technical_report.md`](paper/technical_report.md)
 - **日本語版レポート**: [`paper/technical_report_ja.md`](paper/technical_report_ja.md)
